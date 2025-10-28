@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - Estudiante de Desarrollo Web</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <span class="logo-icon">💜</span>
+                <span class="logo-text">MiPortafolio</span>
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#acerca" class="nav-link">Acerca</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portafolio" class="nav-link">Proyectos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#blog" class="nav-link">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">Estudiante de Desarrollo Web</div>
+                <h1 class="hero-title">Hola, soy <span class="highlight">Carla Elianny Peguero Aguilera</span></h1>
+                <p class="hero-motto">"Aprendiendo y creciendo en el mundo del desarrollo web"</p>
+                <div class="hero-buttons">
+                    <a href="#portafolio" class="btn-primary">Ver mis proyectos</a>
+                    <a href="#contacto" class="btn-secondary">Contáctame</a>
+                </div>
+                <div class="hero-social">
+                    <a href="https://github.com/tu-usuario" target="_blank" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/tu-usuario" target="_blank" class="social-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://twitter.com/tu-usuario" target="_blank" class="social-icon">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="https://via.placeholder.com/400x400" alt="Tu foto profesional" class="avatar">
+                    <div class="image-decoration"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Desplázate</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Sección Acerca de mí -->
+    <section id="acerca" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Acerca de mí</h2>
+                <p class="section-subtitle">Conoce más sobre mis habilidades y experiencia</p>
+            </div>
+            <div class="about-content">
+                <div class="about-main">
+                    <div class="about-text">
+                        <p>Soy un estudiante apasionado por el desarrollo web, actualmente aprendiendo y mejorando mis habilidades en HTML, CSS, JavaScript y otras tecnologías web.</p>
+                        <p>Mi objetivo es convertirme en un desarrollador full-stack y crear soluciones innovadoras que impacten positivamente en la vida de las personas.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Proyectos</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">6</div>
+                            <div class="stat-label">Meses de aprendizaje</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">5</div>
+                            <div class="stat-label">Tecnologías</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skills-section">
+                    <h3>Habilidades Técnicas</h3>
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h4>Frontend</h4>
+                            <div class="skill-list">
+                                <div class="skill-item">
+                                    <span class="skill-name">HTML5 & CSS3</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">JavaScript (ES6+)</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="80"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Responsive Design</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">SCSS/SASS</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="70"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h4>Herramientas</h4>
+                            <div class="skill-list">
+                                <div class="skill-item">
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">VS Code</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Figma</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="75"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Vercel/Netlify</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="80"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category">
+                            <h4>En Aprendizaje</h4>
+                            <div class="skill-list">
+                                <div class="skill-item">
+                                    <span class="skill-name">React</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="60"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Node.js</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="50"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Bases de datos</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="40"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">APIs</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-level="55"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="soft-skills-section">
+                    <h3>Habilidades Blandas</h3>
+                    <div class="soft-skills">
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>Trabajo en equipo</h4>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h4>Aprendizaje continuo</h4>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <h4>Resolución de problemas</h4>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h4>Adaptabilidad</h4>
+                        </div>
+                        <div class="soft-skill-card">
+                            <div class="soft-skill-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <h4>Gestión del tiempo</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Portafolio -->
+    <section id="portafolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mi Portafolio</h2>
+                <p class="section-subtitle">Proyectos académicos y personales</p>
+            </div>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="html-css">HTML/CSS</button>
+                <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                <button class="filter-btn" data-filter="responsive">Responsive</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Proyecto: Pastelería -->
+                <div class="portfolio-item" data-category="html-css responsive">
+                    <div class="portfolio-image">
+                        <img src="img/primer proyecto.png" alt="Pastelería">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://verdant-sunflower-ebf3b8.netlify.app/" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/lange-page" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Pastelería</h3>
+                        <p class="portfolio-description">Primer Proyecto de landing page</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Card Dress -->
+                <div class="portfolio-item" data-category="html-css responsive">
+                    <div class="portfolio-image">
+                        <img src="img/segundo proyecto.png" alt="Card Dress">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://68c8182d2183f00b391436ee--carddress.netlify.app/" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/card-dress" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Card Dress</h3>
+                        <p class="portfolio-description">Sitio de práctica para las cards</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Netflix Page -->
+                <div class="portfolio-item" data-category="html-css responsive javascript">
+                    <div class="portfolio-image">
+                        <img src="img/tercer proyecto.png" alt="Netflix Page">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://mipaginacom1122.netlify.app/?authuser=0" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/page" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Netflix Page</h3>
+                        <p class="portfolio-description">Página de simulación de Stranger Things.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Hover Page -->
+                <div class="portfolio-item" data-category="html-css responsive">
+                    <div class="portfolio-image">
+                        <img src="img/4to proyecto.png" alt="Hover Page">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://papaya-puffpuff-c7d15a.netlify.app/" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Hover Page</h3>
+                        <p class="portfolio-description">Mi práctica sencilla de hover page con deploy manual.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                            <span class="tech-tag">Manual Deploy</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Login Page -->
+                <div class="portfolio-item" data-category="html-css responsive javascript">
+                    <div class="portfolio-image">
+                        <img src="img/proyecto 13.png" alt="Login Page">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://statuesque-kitten-2ceb27.netlify.app/" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/login" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Login Page</h3>
+                        <p class="portfolio-description">Simulación de login muy interactiva</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Hermès -->
+                <div class="portfolio-item" data-category="html-css responsive javascript">
+                    <div class="portfolio-image">
+                        <img src="img/Proyecto 15.png" alt="Hermès">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://imaginative-malasada-cdaee0.netlify.app/" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/nike" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Hermès</h3>
+                        <p class="portfolio-description">Página de una cartera Hermès.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Música -->
+                <div class="portfolio-item" data-category="html-css responsive">
+                    <div class="portfolio-image">
+                        <img src="img/proyecto 16.png" alt="Música">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://statuesque-sundae-c8b649.netlify.app/?authuser=0" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/m-sica" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Música</h3>
+                        <p class="portfolio-description">Una card con una canción de Alicia Keys.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Disney World -->
+                <div class="portfolio-item" data-category="html-css responsive">
+                    <div class="portfolio-image">
+                        <img src="img/proyecto 17.png" alt="Disney World">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://euphonious-taffy-0610ae.netlify.app/" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/turismo" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Disney World</h3>
+                        <p class="portfolio-description">Página de turismo (disney world)</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Segunda Hover page -->
+                <div class="portfolio-item" data-category="html-css responsive">
+                    <div class="portfolio-image">
+                        <img src="img/proyecto 18.png" alt="Segunda Hover page">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://comfy-kheer-249b55.netlify.app/" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/hover-page" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Segunda Hover page</h3>
+                        <p class="portfolio-description">Esta Hover page es más avanzada que la anterior.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Proyecto: Cards Avanzado -->
+                <div class="portfolio-item" data-category="html-css responsive">
+                    <div class="portfolio-image">
+                        <img src="img/19.png" alt="Cards Avanzado">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-links">
+                                <a href="https://keen-scone-57a9a6.netlify.app/?authuser=0" target="_blank" class="portfolio-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                </a>
+                                <a href="https://github.com/Aguilera433/cartas" target="_blank" class="portfolio-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-content">
+                        <h3 class="portfolio-title">Cards Avanzado</h3>
+                        <p class="portfolio-description">Cards con mucho más detalle y mucho más nivel.</p>
+                        <div class="portfolio-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">Responsive</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="portfolio-cta">
+                <p>¿Te gusta lo que ves? ¡Contáctame para trabajar juntos!</p>
+                <a href="#contacto" class="btn-primary">Hablemos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Blog -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Mi Blog</h2>
+                <p class="section-subtitle">Reflexiones y aprendizajes sobre desarrollo web</p>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Entrada 1 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x200" alt="Entrada de blog">
+                        <div class="blog-badge">Desarrollo Web</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">Mis primeros pasos en HTML y CSS</h3>
+                        <p class="blog-excerpt">Comparto mi experiencia aprendiendo los fundamentos del desarrollo web frontend...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> 15 Oct, 2023</span>
+                            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Entrada 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x200" alt="Entrada de blog">
+                        <div class="blog-badge">Herramientas</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">Por qué elegí VS Code como mi editor</h3>
+                        <p class="blog-excerpt">Descubre las extensiones y configuraciones que me han ayudado a ser más productivo...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> 5 Nov, 2023</span>
+                            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Entrada 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://via.placeholder.com/400x200" alt="Entrada de blog">
+                        <div class="blog-badge">Despliegue</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3 class="blog-title">Desplegando mi primer proyecto en Netlify</h3>
+                        <p class="blog-excerpt">Guía paso a paso para publicar un sitio web estático usando Netlify...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date"><i class="far fa-calendar"></i> 20 Dic, 2023</span>
+                            <a href="#" class="blog-link">Leer más <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="blog-cta">
+                <a href="#" class="btn-secondary">Ver todas las entradas</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Información de contacto</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>tu-email@ejemplo.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Ubicación</h4>
+                            <p>Tu ciudad, País</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Institución</h4>
+                            <p>Nombre de tu escuela/universidad</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Sígueme en redes</h4>
+                        <div class="social-links">
+                            <a href="https://github.com/Aguilera433" target="_blank" class="social-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Enviar mensaje</button>
+                </form>
+            </div>
+
+            <div class="back-to-course">
+                <a href="#" class="btn-secondary">Volver al portafolio del curso</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">💜</span>
+                    <span class="logo-text">MiPortafolio</span>
+                </div>
+                <p class="footer-text">Portafolio estudiantil en desarrollo continuo</p>
+                <div class="footer-social">
+                    <a href="https://github.com/Aguilera433" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Carla Elianny Peguero Aguilera. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
